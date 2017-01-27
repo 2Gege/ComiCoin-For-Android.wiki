@@ -22,6 +22,7 @@ index.php?app=api&mod=Oauth&act=logout
 
 ### 参数说明
 * login 手机号或用户名  
+
 ### 返回
 * array [status] 状态（0:失败；1:成功；）
 * array [msg] 提示
